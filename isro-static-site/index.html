@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ISRO ✦ भारत | India's Journey to Space</title>
+    <link rel="icon" type="image/jpeg" href="isro1.png">
+    <meta name="description" content="Explore India's incredible space journey with ISRO — from Aryabhata in 1975 to Chandrayaan-3 and Aditya-L1 in 2023." />
+    <meta property="og:title" content="ISRO — India's Journey to Space" />
+    <meta property="og:description" content="Five decades of India launching dreams into orbit." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+      <div class="nav-logo">
+          <span class="logo-isro">ISRO</span>
+          <span class="logo-star">✦</span>
+          <span class="logo-bharat">भारत</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#missions">Missions</a></li>
+        <li><a href="#scientists">Scientists</a></li>
+        <li><a href="#upcoming">Upcoming</a></li>
+        <li><a href="#facts">Fun Facts</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <canvas class="star-canvas" id="starCanvas"></canvas>
+      <div class="shooting-stars"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="hero-badge reveal">Est. 1969 &middot; Bengaluru, India</div>
+        <h1 class="hero-title reveal">
+          India's Journey<br /><span class="gold">to Space</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          From a nation that launched its first satellite on a bicycle to landing on the Moon's south pole &mdash;
+          ISRO's story is one of dreams, determination, and discovery.
+        </p>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-number" data-target="100">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Satellites Launched</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-target="54">0</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number" data-target="36">0</span>
+            <span class="stat-label">Countries Served</span>
+          </div>
+        </div>
+        <a href="#missions" class="cta-btn reveal">Explore Missions ↓</a>
+      </div>
+      <div class="rocket-animation" aria-hidden="true">
+        <div class="rocket-svg">
+          <div class="rocket-body">
+            <div class="rocket-tip"></div>
+            <div class="rocket-body-main">
+              <div class="rocket-window"></div>
+            </div>
+            <div class="rocket-fins">
+              <div class="fin fin-left"></div>
+              <div class="fin fin-right"></div>
+            </div>
+            <div class="rocket-exhaust">
+              <div class="flame f1"></div>
+              <div class="flame f2"></div>
+              <div class="flame f3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About</span>
+          <h2 class="section-title">What is <span class="gold">ISRO?</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              The <strong>Indian Space Research Organisation (ISRO)</strong> is India's national space agency, founded on
+              <strong>August 15, 1969</strong> by visionary scientist Dr. Vikram Sarabhai.
+              Headquartered in Bengaluru, ISRO operates under the Department of Space.
+            </p>
+            <p>
+              What began with humble dreams &mdash; India's first rocket parts were transported on bicycles and bullock carts &mdash;
+              has grown into one of the world's most successful and cost-effective space programs.
+              ISRO has launched satellites for over 36 countries, conducted historic lunar and Mars missions,
+              and is gearing up to send Indian astronauts into space with the Gaganyaan mission.
+            </p>
+            <p>
+              ISRO's philosophy: <em>"Space technology in service of humankind."</em> Every mission is designed
+              to address India's development needs &mdash; from weather forecasting to remote sensing,
+              from communications to navigation.
+            </p>
+          </div>
+          <div class="about-cards reveal">
+            <div class="about-card">
+              <div class="about-card-icon">🌍</div>
+              <h3>Earth Observation</h3>
+              <p>IRS satellites help with agriculture, disaster management, and urban planning</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">📡</div>
+              <h3>Communication</h3>
+              <p>INSAT series provides TV broadcasting, weather data, and telecommunications</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">🧭</div>
+              <h3>Navigation</h3>
+              <p>NavIC &mdash; India's own GPS &mdash; covers the entire subcontinent with precision</p>
+            </div>
+            <div class="about-card">
+              <div class="about-card-icon">🌑</div>
+              <h3>Exploration</h3>
+              <p>Chandrayaan and Mangalyaan missions pushed the boundaries of deep space</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Missions Timeline Section -->
+    <section class="section section-dark" id="missions">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">History</span>
+          <h2 class="section-title">Mission <span class="gold">Timeline</span></h2>
+          <p class="section-desc">Five decades of launching dreams into orbit</p>
+        </div>
+        <div class="timeline-filter reveal">
+          <button class="filter-btn active" data-filter="all">All Missions</button>
+          <button class="filter-btn" data-filter="success">Successful</button>
+          <button class="filter-btn" data-filter="partial">Partial Success</button>
+        </div>
+        <div class="missions-grid" id="missionsGrid">
+
+          <div class="mission-card reveal" data-status="success">
+            <div class="mission-year">1975</div>
+            <div class="mission-icon">🛰️</div>
+            <h3 class="mission-name">Aryabhata</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">India's first satellite, built entirely by Indian scientists. Named after the ancient mathematician, it carried experiments in X-ray astronomy and solar physics.</p>
+            <div class="mission-meta">
+              <span>Launch Vehicle: Kosmos-3M</span>
+              <span>Mass: 360 kg</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal" data-status="success">
+            <div class="mission-year">1980</div>
+            <div class="mission-icon">🚀</div>
+            <h3 class="mission-name">Rohini</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">First satellite launched by an Indian-built rocket (SLV-3). India became the 6th country to launch a satellite with its own rocket — a landmark in indigenous capability.</p>
+            <div class="mission-meta">
+              <span>Launch Vehicle: SLV-3</span>
+              <span>Mass: 35 kg</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal" data-status="success">
+            <div class="mission-year">1983</div>
+            <div class="mission-icon">📡</div>
+            <h3 class="mission-name">INSAT-1B</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">India's first operational multipurpose communication and meteorological satellite. Revolutionised TV broadcasting and weather monitoring across the nation.</p>
+            <div class="mission-meta">
+              <span>Orbit: Geostationary</span>
+              <span>Service: 10+ years</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal" data-status="success">
+            <div class="mission-year">2008</div>
+            <div class="mission-icon">🌙</div>
+            <h3 class="mission-name">Chandrayaan-1</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">India's first lunar mission. Discovered water molecules on the Moon's surface — one of the most significant lunar discoveries of the 21st century. Orbited the Moon for 312 days.</p>
+            <div class="mission-meta">
+              <span>Launch Vehicle: PSLV-C11</span>
+              <span>Cost: ₹386 crore</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal" data-status="success">
+            <div class="mission-year">2013</div>
+            <div class="mission-icon">🔴</div>
+            <h3 class="mission-name">Mangalyaan</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">Mars Orbiter Mission &mdash; India's first interplanetary mission and the world's most affordable Mars mission. India became the first Asian nation to reach Mars orbit on its very first attempt.</p>
+            <div class="mission-meta">
+              <span>Cost: ₹450 crore</span>
+              <span>Journey: 780M km</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal" data-status="partial">
+            <div class="mission-year">2019</div>
+            <div class="mission-icon">🌙</div>
+            <h3 class="mission-name">Chandrayaan-2</h3>
+            <span class="mission-badge badge-partial">Partial Success</span>
+            <p class="mission-objective">India's second lunar mission with orbiter, lander (Vikram), and rover (Pragyan). The orbiter continues functioning brilliantly; lander communication was lost 2.1 km from the surface.</p>
+            <div class="mission-meta">
+              <span>Launch Vehicle: GSLV Mk-III</span>
+              <span>Orbiter: Still Active</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal mission-featured" data-status="success">
+            <div class="mission-featured-label">Historic Achievement</div>
+            <div class="mission-year">2023</div>
+            <div class="mission-icon">🏆</div>
+            <h3 class="mission-name">Chandrayaan-3</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">India's triumphant lunar south pole landing on August 23, 2023. India became the first nation to land near the lunar south pole and the fourth country ever to achieve a soft lunar landing. Jai Hind!</p>
+            <div class="mission-meta">
+              <span>Landing: South Pole</span>
+              <span>Cost: ₹615 crore</span>
+            </div>
+          </div>
+
+          <div class="mission-card reveal" data-status="success">
+            <div class="mission-year">2023</div>
+            <div class="mission-icon">☀️</div>
+            <h3 class="mission-name">Aditya-L1</h3>
+            <span class="mission-badge badge-success">Success</span>
+            <p class="mission-objective">India's first solar observatory mission. Positioned at the Sun-Earth Lagrange Point 1, about 1.5 million km from Earth, studying solar corona, solar winds, and space weather.</p>
+            <div class="mission-meta">
+              <span>Launch Vehicle: PSLV-C57</span>
+              <span>Orbit: L1 Halo</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Scientists Section -->
+    <section class="section" id="scientists">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visionaries</span>
+          <h2 class="section-title">The <span class="gold">Scientists</span></h2>
+          <p class="section-desc">The brilliant minds who propelled India into the stars</p>
+        </div>
+        <div class="scientists-grid">
+
+          <div class="scientist-card reveal">
+            <div class="scientist-avatar">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LvPPlY2ecuIfwKqTux0a7UuU4ovo2csaXWd6HZFf4olKY-IjuOZt3QQBw24RGXMuEm9GFKBPYwg-9QBoH_f1guDrJ_uwNY8vfxNB4d8X&s=10"
+                alt="Dr. Vikram Sarabhai"
+                class="scientist-image"
+              >
+            </div>
+            <h3 class="scientist-name">Dr. Vikram Sarabhai</h3>
+            <span class="scientist-role">Father of ISRO · 1919–1971</span>
+            <p class="scientist-bio">
+              The architect of India's space programme. Dr. Sarabhai founded ISRO in
+              1969 with a clear vision — space technology should serve India's
+              development needs. He established the Thumba Equatorial Rocket Launching
+              Station using a church as a lab and a bishop's house as an office.
+            </p>
+            <div class="scientist-quote">
+              "There is no question of the relevance of space activities in a nation
+              with problems of poverty."
+            </div>
+          </div>
+
+          <div class="scientist-card scientist-featured reveal">
+            <div class="scientist-avatar">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNavkgJsHreduk09anSgn2BjCFEkn-e5PUhB3Kz5GdV5GpqH-WE8BMqlXWgkS8VHUWAd8v1UHaVPoD-iUCxUi6_0rptCv2nG6SZnuUdPCR&s=10"
+                alt="Dr. APJ Abdul Kalam"
+                class="scientist-image"
+              >
+            </div>
+            <h3 class="scientist-name">Dr. APJ Abdul Kalam</h3>
+            <span class="scientist-role">Missile Man of India · 1931–2015</span>
+            <p class="scientist-bio">
+              The beloved People's President and India's Missile Man. Dr. Kalam led the
+              development of India's first indigenous Satellite Launch Vehicle (SLV-3),
+              placing Rohini in orbit in 1980. His work on Agni and Prithvi missiles
+              transformed India's defence and space capabilities.
+            </p>
+            <div class="scientist-quote">
+              "Dream, dream, dream. Dreams transform into thoughts, and thoughts result
+              in action."
+            </div>
+          </div>
+
+          <div class="scientist-card reveal">
+            <div class="scientist-avatar">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_hp6I75_4YTaxzyiIosXMm9nPceUUX-W4j5_2h8jkCQHdd3b63aRlRQo5hlm1VGtVvTYHH2Dy0IIZ_mziy3S1zhTr69iyEo4u9BsQHkMQ&s=10"
+                alt="S. Somanath"
+                class="scientist-image"
+              >
+            </div>
+            <h3 class="scientist-name">S. Somanath</h3>
+            <span class="scientist-role">Former ISRO Chairman</span>
+            <p class="scientist-bio">
+              Under S. Somanath's leadership, ISRO achieved its greatest milestone —
+              landing Chandrayaan-3 on the Moon's south pole in 2023. An aerospace
+              engineer par excellence, he previously led development of the GSLV Mk-III
+              launch vehicle and helped advance India's Gaganyaan programme.
+            </p>
+            <div class="scientist-quote">
+              "India's space programme is about using technology for social uplift —
+              not just exploration."
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Missions Section -->
+    <section class="section section-dark" id="upcoming">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Future</span>
+          <h2 class="section-title">Upcoming <span class="gold">Missions</span></h2>
+          <p class="section-desc">India's ambitious next chapter in space exploration</p>
+        </div>
+        <div class="upcoming-grid">
+
+          <div class="upcoming-card reveal">
+            <div class="upcoming-glow"></div>
+            <div class="upcoming-icon">👨‍🚀</div>
+            <div class="upcoming-content">
+              <div class="upcoming-tag">Human Spaceflight</div>
+              <h3 class="upcoming-name">Gaganyaan</h3>
+              <p class="upcoming-desc">India's first crewed orbital mission. Four Indian Air Force pilots have been trained as astronaut-candidates (Gaganauts). The mission will place a 3-person crew into 400 km orbit for 3 days, making India the 4th nation to independently send humans to space.</p>
+              <div class="upcoming-details">
+                <span class="detail-chip">Target: 2025&ndash;26</span>
+                <span class="detail-chip">Orbit: 400 km LEO</span>
+                <span class="detail-chip">Crew: 3 Gaganauts</span>
+              </div>
+              <div class="upcoming-progress">
+                <div class="progress-label">Development Progress <span class="progress-pct">72%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="--pct:72%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="upcoming-card reveal">
+            <div class="upcoming-glow"></div>
+            <div class="upcoming-icon">🌍</div>
+            <div class="upcoming-content">
+              <div class="upcoming-tag">Earth Observation</div>
+              <h3 class="upcoming-name">NISAR</h3>
+              <p class="upcoming-desc">NASA-ISRO Synthetic Aperture Radar &mdash; a joint US-India mission. Will map Earth's entire surface every 12 days using dual-band radar. Designed to study ecosystems, ice sheets, natural hazards, and sea level rise with unprecedented detail.</p>
+              <div class="upcoming-details">
+                <span class="detail-chip">Target: 2025</span>
+                <span class="detail-chip">NASA + ISRO</span>
+                <span class="detail-chip">L &amp; S Band Radar</span>
+              </div>
+              <div class="upcoming-progress">
+                <div class="progress-label">Development Progress <span class="progress-pct">90%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="--pct:90%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="upcoming-card reveal">
+            <div class="upcoming-glow"></div>
+            <div class="upcoming-icon">🌟</div>
+            <div class="upcoming-content">
+              <div class="upcoming-tag">Planetary Exploration</div>
+              <h3 class="upcoming-name">Shukrayaan-1</h3>
+              <p class="upcoming-desc">India's first Venus mission. The orbiter will study Venus's surface, atmosphere, and its intense greenhouse effect &mdash; helping scientists understand how a planet so similar to Earth became a hellish world of 465&deg;C temperatures.</p>
+              <div class="upcoming-details">
+                <span class="detail-chip">Target: 2028</span>
+                <span class="detail-chip">Destination: Venus</span>
+                <span class="detail-chip">Type: Orbiter</span>
+              </div>
+              <div class="upcoming-progress">
+                <div class="progress-label">Development Progress <span class="progress-pct">40%</span></div>
+                <div class="progress-bar"><div class="progress-fill" style="--pct:40%"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section class="section" id="facts">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Did You Know?</span>
+          <h2 class="section-title">Fun <span class="gold">Facts</span></h2>
+        </div>
+        <div class="facts-grid">
+          <div class="fact-card reveal">
+            <div class="fact-number">01</div>
+            <p>ISRO's Mangalyaan cost less than the budget of the Hollywood movie <em>Gravity</em> &mdash; making it the world's most affordable Mars mission.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">02</div>
+            <p>India's first rocket was transported on a <strong>bicycle</strong> to the Thumba launch station, located near the magnetic equator in Kerala.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">03</div>
+            <p>ISRO set a world record in 2017 by launching <strong>104 satellites</strong> in a single mission on one PSLV rocket &mdash; shattering the previous record of 37.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">04</div>
+            <p>Chandrayaan-1 confirmed the presence of <strong>water molecules</strong> on the Moon &mdash; one of the most significant lunar discoveries of the 21st century.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">05</div>
+            <p>India is the only country to successfully orbit Mars on its <strong>first attempt</strong>, while the US, Russia, and Europe all failed their first tries.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">06</div>
+            <p>ISRO's NavIC navigation system can pinpoint location to within <strong>5 metres</strong> &mdash; more precise than standard civilian GPS in the region.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">07</div>
+            <p>India's launch sites sit near the equator, giving every rocket a <strong>natural speed boost</strong> of ~460 m/s from Earth's rotation &mdash; saving fuel on every mission.</p>
+          </div>
+          <div class="fact-card reveal">
+            <div class="fact-number">08</div>
+            <p>The Chandrayaan-3 lander is named <strong>Vikram</strong> (after Dr. Sarabhai) and the rover <strong>Pragyan</strong> (Sanskrit for wisdom), honouring India's heritage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="nav-logo">
+                <span class="logo-isro">ISRO</span>
+                <span class="logo-star">✦</span>
+                <span class="logo-bharat">भारत</span>
+            </div>
+            <p>Indian Space Research Organisation<br />Est. 1969 &middot; Bengaluru, India</p>
+          </div>
+          <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="#about">About ISRO</a>
+            <a href="#missions">Mission Timeline</a>
+            <a href="#scientists">Scientists</a>
+            <a href="#upcoming">Upcoming Missions</a>
+            <a href="#facts">Fun Facts</a>
+          </div>
+          <div class="footer-links">
+            <h4>Official</h4>
+            <a href="https://www.isro.gov.in" target="_blank" rel="noopener">ISRO Website</a>
+            <a href="https://www.isro.gov.in/Mission.html" target="_blank" rel="noopener">All Missions</a>
+          </div>
+          <div class="footer-quote">
+            <div class="quote-mark">&ldquo;</div>
+            <p>Space, the final frontier &mdash; India is not only reaching for it, but arriving there with dignity, precision, and purpose.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>Made with &hearts; to celebrate India's extraordinary space journey &nbsp;&middot;&nbsp; <span class="gold">Jai Hind 🇮🇳</span></p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" title="Back to top">↑</button>
+
+    <script type="module" src="/src/main.js"></script>
+    <script src='https://www.noupe.com/embed/019efdb8ef3a7bdf861ead5db6a9ab081d51.js'></script>
+  </body>
+</html>
